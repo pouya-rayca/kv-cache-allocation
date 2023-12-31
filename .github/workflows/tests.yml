@@ -1,0 +1,20 @@
+name: Cache and scheduler verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: rustfmt --edition 2021 --check src/main.rs
+      - run: mkdir -p bin && rustc --edition 2021 --test src/main.rs -o bin/tests
+      - run: bin/tests
+      - run: rustc --edition 2021 -O src/main.rs -o bin/kvsim
+      - run: python -m unittest analysis.test_memory
+      - run: python analysis/validate.py bin/kvsim
+      - run: bin/kvsim sweep --verify > fresh.csv && diff -u examples/sweep.csv fresh.csv
+      - run: python analysis/compare.py fresh.csv > report.md && diff -u examples/comparison.md report.md
