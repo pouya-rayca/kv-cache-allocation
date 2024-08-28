@@ -1,3 +1,7 @@
 bin/
 target/
 runs/
+
+__pycache__/
+*.py[cod]
+.venv/
