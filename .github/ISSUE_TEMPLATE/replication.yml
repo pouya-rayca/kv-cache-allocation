@@ -1,0 +1,36 @@
+name: Replication discrepancy
+description: Report a calculation that differs from a reference result
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [replication guide](https://github.com/pouya-rayca/kv-cache-allocation/blob/main/RESEARCH.md) and [study protocol](https://github.com/pouya-rayca/kv-cache-allocation/blob/main/precision/README.md) first.
+        Share a minimal public or synthetic example. Remove credentials, private records and identifiable information.
+  - type: input
+    id: revision
+    attributes:
+      label: Commit and runtime versions
+      description: Include the commit ID, operating system and relevant library versions.
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Experiment and inputs
+      description: Provide page dimensions, encoded bytes including scales and metadata, query distribution and the error metric. Distinguish model estimates from timings.
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands to reproduce the result
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: Expected and observed results
+      description: Link the reference result. Include the observed value, units and tolerance if applicable.
+    validations:
+      required: true

@@ -4,6 +4,16 @@ A burst of requests arrives with the same system prompt. The first request is st
 
 This CPU simulation studies that decision at the level of **physical memory pages, request queues and prefill work**. A Rust engine models reservations, prefix publication, eviction and continuous admission. A separate Python replay reconstructs pinned memory from completed request intervals. The simulator requires no model weights, CUDA runtime or third-party packages.
 
+**[Study guide · Can faster admission require more prefill work?](RESEARCH.md)**
+
+With LRU caching fixed, admitting a request that fits reduces mean p95 time to first token by 2.25 ticks on stationary traffic. It also adds 72 prefill tokens per trace. Individual seeds reverse the latency comparison.
+
+## When should an attention head spend more bytes on a page?
+
+The [precision study](precision/results.json) packs actual key and value pages, then measures attention error when query locations shift. A tiny exhaustive search shows where adding single-page errors can choose the wrong schedule. These measurements cover encoded bytes and numerical error on synthetic tensors.
+
+[Mixed-precision allocation and retrieval shift](precision/README.md) · [Study implementation](precision/)
+
 ```mermaid
 flowchart LR
     A["Arrival trace"] --> B["Admission queue"]
@@ -72,7 +82,7 @@ The [Rust tests](src/tests.rs) include a closed-form single-request latency chec
 
 ## What this model leaves out
 
-The simulator knows final output lengths when admitting requests and reserves enough pages for completion. There is no mid-decode growth failure, speculative execution, preemption, tensor arithmetic or communication model. No real prompt contents are processed. Use this implementation to compare policy behavior under explicit assumptions. Hardware throughput and service-level targets require measured traces and calibrated execution costs. This project includes AI-assisted code and documentation.
+The simulator knows final output lengths when admitting requests and reserves enough pages for completion. There is no mid-decode growth failure, speculative execution, preemption, tensor arithmetic or communication model. No real prompt contents are processed. Use this implementation to compare policy behavior under explicit assumptions. Hardware throughput and service-level targets require measured traces and calibrated execution costs.
 
 ## Provenance
 
