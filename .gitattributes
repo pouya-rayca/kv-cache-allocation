@@ -1,0 +1,3 @@
+# Keep source files portable and let Linguist infer each language.
+*.py text eol=lf
+*.rs text eol=lf
