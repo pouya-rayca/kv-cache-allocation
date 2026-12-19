@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title description">
+<title id="title">Five requests on four physical pages</title>
+<desc id="description">Request 1 waits one tick for publication. Request 4 uses the idle prefix at tick 16 and decodes immediately.</desc>
+<rect width="960" height="390" rx="16" fill="#101d2d"/>
+<text x="34" y="46" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">Five requests on four physical pages</text>
+<circle cx="49" cy="77" r="6" fill="#ffb56b"/>
+<text x="64" y="83" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="start">In queue</text>
+<circle cx="201" cy="77" r="6" fill="#a0baff"/>
+<text x="216" y="83" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="start">Prefill</text>
+<circle cx="328" cy="77" r="6" fill="#55deca"/>
+<text x="343" y="83" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="550" text-anchor="start">Decode</text>
+<text x="926" y="83" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="end">TICK  /  16 tokens per page</text>
+<line x1="134" y1="110" x2="134" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="134" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">0</text>
+<line x1="171" y1="110" x2="171" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="171" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">1</text>
+<line x1="208" y1="110" x2="208" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="208" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">2</text>
+<line x1="282" y1="110" x2="282" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="282" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">4</text>
+<line x1="319" y1="110" x2="319" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="319" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">5</text>
+<line x1="393" y1="110" x2="393" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="393" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">7</text>
+<line x1="467" y1="110" x2="467" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="467" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">9</text>
+<line x1="504" y1="110" x2="504" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="504" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">10</text>
+<line x1="578" y1="110" x2="578" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="578" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">12</text>
+<line x1="652" y1="110" x2="652" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="652" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">14</text>
+<line x1="726" y1="110" x2="726" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="726" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">16</text>
+<line x1="800" y1="110" x2="800" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="800" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">18</text>
+<line x1="911" y1="110" x2="911" y2="292" stroke="#35455c" stroke-width="1"/>
+<text x="911" y="317" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">21</text>
+<text x="34" y="131" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Req 0</text>
+<rect x="135" y="112" width="35" height="24" rx="4" fill="#a0baff"/>
+<rect x="172" y="112" width="294" height="24" rx="4" fill="#55deca"/>
+<text x="34" y="168" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Req 1</text>
+<rect x="135" y="149" width="35" height="24" rx="4" fill="#ffb56b"/>
+<rect x="172" y="149" width="35" height="24" rx="4" fill="#a0baff"/>
+<rect x="209" y="149" width="294" height="24" rx="4" fill="#55deca"/>
+<text x="34" y="205" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Req 2</text>
+<rect x="172" y="186" width="35" height="24" rx="4" fill="#a0baff"/>
+<rect x="209" y="186" width="109" height="24" rx="4" fill="#55deca"/>
+<text x="34" y="242" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Req 3</text>
+<rect x="283" y="223" width="35" height="24" rx="4" fill="#ffb56b"/>
+<rect x="320" y="223" width="35" height="24" rx="4" fill="#a0baff"/>
+<rect x="357" y="223" width="146" height="24" rx="4" fill="#55deca"/>
+<text x="34" y="279" fill="#f1f7ff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" text-anchor="start">Req 4</text>
+<rect x="727" y="260" width="183" height="24" rx="4" fill="#55deca"/>
+<text x="536" y="170" fill="#a0baff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="start">Shared page published</text>
+<text x="529" y="279" fill="#55deca" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="start">Warm admission  →</text>
+<line x1="34" y1="336" x2="926" y2="336" stroke="#35455c" stroke-width="1"/>
+<text x="34" y="369" fill="#b3c4d5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Intervals show work during each tick. The first token becomes available one tick after decode begins.</text>
+</svg>
